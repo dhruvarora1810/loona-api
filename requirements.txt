@@ -1,0 +1,10 @@
+streamlit
+fastapi
+uvicorn
+requests
+opencv-python
+python-dotenv
+openai
+pydexcom
+pyttsx3
+python-multipart
